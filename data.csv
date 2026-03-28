@@ -1,58 +1,294 @@
 text,label
-I love this product,positive
+Hello,neutral
+Hi there,neutral
+Good morning,neutral
+Good evening,neutral
+How are you,neutral
+I am here,neutral
+This is a book,neutral
+Today is Monday,neutral
+I have a pen,neutral
+This is my phone,neutral
+Nice to meet you,neutral
+What is your name,neutral
+I am going to school,neutral
+It is raining today,neutral
+The sky is blue,neutral
+I am sitting here,neutral
+This is a table,neutral
+I am writing something,neutral
+Let’s start now,neutral
+This is fine,neutral
+I am okay,neutral
+Nothing much,neutral
+It is normal,neutral
+Just another day,neutral
+I am available,neutral
+No problem,neutral
+It works,neutral
+Okay,neutral
+That is it,neutral
+I see,neutral
+I understand,neutral
+Let me check,neutral
+It is done,neutral
+I will try,neutral
+Maybe later,neutral
+This is simple,neutral
+I am ready,neutral
+Just wait,neutral
+No comments,neutral
+It is average,neutral
+I am here now,neutral
+Nothing special,neutral
+It is okay,neutral
+Same as before,neutral
+Let it be,neutral
+I don’t know,neutral
+It is common,neutral
+All good,neutral
+This is usual,neutral
+I am thinking,neutral
+Just a moment,neutral
+This is basic,neutral
+It is standard,neutral
+No changes,neutral
+I agree,neutral
+I disagree,neutral
+That’s all,neutral
+Continue,neutral
+Proceed,neutral
+Let’s go,neutral
+Stop here,neutral
+Keep going,neutral
+Just checking,neutral
+This is normal,neutral
+No updates,neutral
+Still working,neutral
+All set,neutral
+Just started,neutral
+Almost done,neutral
+Finished,neutral
+No idea,neutral
+I will see,neutral
+It depends,neutral
+Maybe,neutral
+Sure,neutral
+Fine,neutral
+Alright,neutral
+Understood,neutral
+Confirmed,neutral
+Accepted,neutral
+Rejected,neutral
+Pending,neutral
+Processing,neutral
+Completed,neutral
+Waiting,neutral
+Loading,neutral
+Saving,neutral
+Opening,neutral
+Closing,neutral
+Reading,neutral
+Writing,neutral
+Listening,neutral
+Watching,neutral
+Checking again,neutral
+Trying again,neutral
+Done now,neutral
+End,neutral
+
+I love this,positive
 This is amazing,positive
 I am very happy,positive
-I am good, positive
-I am very happy,positive
-I am happy,positive
-I feel happy,positive
-I am feeling great,positive
 This is wonderful,positive
-I really like this,positive
-Not bad,positive
-Absolutely fantastic,positive
- love this product,positive
-This is amazing,positive
-I am very happy,positive
-I am good, positive
-I am very happy,positive
-I am happy,positive
-I feel happy,positive
-I am feeling great,positive
-This is wonderful,positive
-I really like this,positive
-Not bad,positive
-Absolutely fantastic,positive
-
-
+Great job,positive
+Excellent work,positive
+I like this a lot,positive
+This is fantastic,positive
+Superb,positive
+Brilliant,positive
+Awesome experience,positive
+Very good,positive
+Loved it,positive
+So happy,positive
+This is perfect,positive
+I really enjoyed this,positive
+Absolutely great,positive
+Nice work,positive
+Very impressive,positive
+I am satisfied,positive
+Best ever,positive
+Highly recommended,positive
+Amazing service,positive
+Great quality,positive
+Very nice,positive
+Good job,positive
+Keep it up,positive
+Well done,positive
+Outstanding,positive
+Fantastic work,positive
+Very useful,positive
+I appreciate it,positive
+Loved the experience,positive
+Excellent product,positive
+Very happy with this,positive
+So good,positive
+Perfect work,positive
+Incredible,positive
+Very cool,positive
+I am impressed,positive
+Top quality,positive
+Great effort,positive
+Loved everything,positive
+Really good,positive
+Worth it,positive
+Best product,positive
+Highly satisfied,positive
+So nice,positive
+Amazing result,positive
+Very helpful,positive
+Good experience,positive
+Great support,positive
+Wonderful service,positive
+Excellent support,positive
+I feel great,positive
+This made my day,positive
+I enjoyed it,positive
+Very smooth,positive
+Super happy,positive
+Perfect experience,positive
+Love it,positive
+This is great,positive
+Nice and easy,positive
+Very comfortable,positive
+Everything is good,positive
+I am pleased,positive
+It works great,positive
+Totally worth it,positive
+Fantastic result,positive
+Brilliant idea,positive
+Superb quality,positive
+Very clean,positive
+Best choice,positive
+Highly appreciated,positive
+Very positive,positive
+Extremely happy,positive
+Loved this product,positive
+Nice design,positive
+Very fast,positive
+Smooth performance,positive
+Great improvement,positive
+Very effective,positive
+Excellent performance,positive
+Best service,positive
+Good quality,positive
+Very reliable,positive
+Perfect solution,positive
+Nice experience,positive
+Great results,positive
+Very enjoyable,positive
+Amazing quality,positive
+Very efficient,positive
+Super easy,positive
+Loved using this,positive
+Very flexible,positive
+Great innovation,positive
+Nice output,positive
+Very useful tool,positive
 
 I hate this,negative
 This is terrible,negative
-Worst experience ever,negative
-I don't like this,negative
-You are bad,negative
+Very bad,negative
+Worst experience,negative
+I don’t like this,negative
 This is awful,negative
+So bad,negative
+Not good,negative
 Very disappointing,negative
-I don't like this,negative
-Hello how are you,neutral
-Good morning,neutral
-Nice to meet you,neutral
-What are you doing,neutral
-This is okay,neutral
-What is your name,neutral
-
-
-Hello how are you,neutral
-Good morning,neutral
-Nice to meet you,neutral
-What are you doing,neutral
-This is okay,neutral
-What is your name,neutral
-Hello how are you,neutral
-Good morning,neutral
-Nice to meet you,neutral
-What are you doing,neutral
-This is okay,neutral
-What is your name,neutral
-
-
+Horrible,negative
+Waste of time,negative
+Poor quality,negative
+Very slow,negative
+Not working,negative
+I am unhappy,negative
+Worst product,negative
+Bad experience,negative
+Not satisfied,negative
+Very poor,negative
+Disappointed,negative
+Terrible service,negative
+Bad quality,negative
+Not worth it,negative
+Very annoying,negative
+Frustrating,negative
+This is useless,negative
+I regret this,negative
+Not helpful,negative
+Worst service,negative
+Very bad product,negative
+Completely useless,negative
+Not good at all,negative
+Very unhappy,negative
+Bad design,negative
+Not reliable,negative
+Waste of money,negative
+Very cheap quality,negative
+Not impressive,negative
+Poor performance,negative
+Worst ever,negative
+I hate it,negative
+This is bad,negative
+Not recommended,negative
+Very disappointing service,negative
+Extremely bad,negative
+Worst quality,negative
+Very irritating,negative
+Not acceptable,negative
+Very weak,negative
+Bad support,negative
+Very confusing,negative
+Does not work,negative
+Very slow performance,negative
+Terrible quality,negative
+Worst support,negative
+Very poor service,negative
+Bad results,negative
+Very messy,negative
+Worst design,negative
+Very hard to use,negative
+Poor experience,negative
+Not user friendly,negative
+Very frustrating,negative
+Not good enough,negative
+Worst decision,negative
+Very buggy,negative
+Lots of errors,negative
+Very unstable,negative
+Not useful,negative
+Bad output,negative
+Very low quality,negative
+Worst interface,negative
+Very unclear,negative
+Not smooth,negative
+Very rough,negative
+Bad system,negative
+Not working properly,negative
+Very bad experience,negative
+Worst ever experience,negative
+Totally useless,negative
+Very disappointing result,negative
+Bad functionality,negative
+Very poor design,negative
+Worst application,negative
+Not good service,negative
+Very bad support,negative
+Terrible interface,negative
+Very unreliable,negative
+Worst product ever,negative
+Bad performance,negative
+Very slow system,negative
+Not efficient,negative
+Very poor results,negative
+Worst output,negative
+Not recommended at all,negative
+Very bad quality,negative
